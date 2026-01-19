@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penny Game</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="presentacion" class="presentacion">
+        <img class="moneda" src="./recursos/moneda.png" alt="Moneda Penny">
+        <p class="pregunta">Vas por calle y vez una moneda en el suelo ¿La recogerias?</p>
+        <div class="contenedor-botones">
+            <button id="si" class="si" onclick="ocultar()">Si</button>
+            <button id="no" class="no" onclick="feli()">No</button>
+        </div>
+    </div>
+    <div id="feli">
+        <img src="./recursos/ed275957d75e80415f38a572619a22e7.gif" alt="aprove">
+        <p class="felicidad">Felicidades pasaste la prueba</p>
+        <audio id="felizsound" src="./recursos/feli.mp3"></audio>
+    </div>
+    <div id="gameover">
+        <p class="alerta">¡¡¡¡ALERTA!!!!</p>
+        <img  class="gif1" src="./recursos/JAYpad.gif" alt="jews jews">
+        <img  class="gif2" src="./recursos/JAYpad.gif" alt="jews jews">
+        <img  class="gif3" src="./recursos/JAYpad.gif" alt="jews jews">
+        <img  class="gif4" src="./recursos/JAYpad.gif" alt="jews jews">
+        <img  class="silueta" src="./recursos/silueta.png" alt="Silueta extrana">
+        <audio id="audio" src="./recursos/hava.mp3"></audio>
+        <audio  id="alert" src="./recursos/alert.mp3" loop></audio>
+    </div>
+
+    <script src="./js/js.js"></script>
+</body>
+</html>

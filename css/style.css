@@ -1,0 +1,170 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: black;
+}
+.presentacion{
+    margin-top: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+}
+.pregunta{
+    width: 50rem;
+    height: auto;
+    text-align: center;
+    font-size: 5rem;
+    color: blue;
+    font-family: 'Roboto'; 
+}
+.moneda{
+    width: 20rem;
+    height: auto;
+}
+button {
+    margin-top: 2rem;
+    width: 10rem;
+    height: 5rem;
+    margin-left: 1rem;
+    margin-right: 1rem;
+    border-radius: 1rem;
+    font-size: 3rem;
+    font-family: 'Roboto';
+}
+.si:hover{
+    background-color: red;
+    cursor: pointer;
+}
+.no:hover{
+    background-color: green;
+    cursor: pointer;
+}
+.silueta{
+    width: 100%;
+    height: 57rem;
+    grid-area: s;
+}
+#gameover {
+    height: auto;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-template-areas: 
+    "gif1 s gif2"
+    "gif3 s gif4";
+    align-items: center;
+    justify-items: center;
+}
+.gif1{
+    width: 100%;
+    height: auto;
+    grid-area: gif1;
+}
+.gif2{
+    width: 100%;
+    grid-area: gif2;
+}
+.gif3{
+    width: 100%;
+    grid-area: gif3;
+}
+.gif4{
+    width: 100%;
+    grid-area: gif4;
+}
+#feli{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#feli img {
+    width: 50rem;
+
+}
+.felicidad {
+    color: yellow;
+    font-size: 5rem;
+    text-align: center;
+    font-family: 'Roboto';
+}
+.alerta{
+    animation: latido 2s infinite ease-in-out;
+    display: inline-block;
+    font-size: 10rem;
+    color: red;
+    position: absolute;
+}
+
+@keyframes latido {
+    0% {
+        transform: scale(1); 
+    }
+    50% {
+        transform: scale(1.1); 
+    }
+    100% {
+        transform: scale(1); 
+    }
+}
+
+
+
+@media (max-width: 1024px) {
+
+    .pregunta {
+        width: 90%;
+        font-size: 2.5rem; 
+    }
+
+    .felicidad {
+        font-size: 2.5rem;
+    }
+
+    .alerta {
+        font-size: 4rem; 
+    }
+
+   
+    .moneda, #feli img {
+        width: 15rem;
+        height: auto;
+        margin-top: 12rem;
+    }
+
+ 
+    button {
+        width: 8rem;
+        height: 4rem;
+        font-size: 2rem;
+    }
+
+
+    #gameover {
+        grid-template-columns: 1fr 1fr; 
+        grid-template-areas: 
+            "gif1 gif2"
+            "s    s"
+            "gif3 gif4";
+        gap: 10px;
+    }
+
+    .silueta {
+        width: 100%;
+        height: auto; 
+        max-height: 40vh; 
+    }
+
+    
+    .gif1, .gif2, .gif3, .gif4 {
+        width: 70%; 
+    }
+}
